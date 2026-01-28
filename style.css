@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    text-align: center;
+}
+
+header {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #eee;
+}
+
+h1 {
+    color: #2c3e50;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+}
+
+.grid-controls, .color-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+button, input[type="color"] {
+    padding: 10px 15px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button {
+    background-color: #3498db;
+    color: white;
+    font-weight: 600;
+}
+
+button:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+input[type="range"] {
+    width: 200px;
+    cursor: pointer;
+}
+
+input[type="color"] {
+    width: 50px;
+    height: 40px;
+    padding: 0;
+}
+
+label {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+#grid-value {
+    font-weight: bold;
+    color: #2c3040;
+    min-width: 80px;
+    display: inline-block;
+}
+
+.grid-container {
+    width: 100%;
+    max-width: 600px;
+    height: 600px;
+    margin: 0 auto;
+    border: 2px solid #333;
+    border-radius: 5px;
+    overflow: hidden;
+    display: grid;
+    /* Grid will be created by JavaScript */
+}
+
+.grid-cell {
+    border: 1px solid #eee;
+    background-color: white;
+    transition: background-color 0.1s;
+}
+
+/* Different button colors for different actions */
+#clear-btn {
+    background-color: #7869ff;
+}
+
+#clear-btn:hover {
+    background-color: #525eff;
+}
+
+
+
+
+#eraser-btn {
+    background-color: #95a5a6;
+}
+
+#eraser-btn:hover {
+    background-color: #7f8c8d;
+}
+
+footer {
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+    color: #7f8c8d;
+    font-size: 0.9rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .grid-container {
+        height: 400px;
+    }
+    
+    .controls {
+        padding: 15px;
+    }
+    
+    .grid-controls, .color-controls {
+        gap: 10px;
+    }
+    
+    button {
+        padding: 8px 12px;
+        font-size: 0.9rem;
+    }
+}
